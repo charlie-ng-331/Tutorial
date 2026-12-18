@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>邊類朋友玩邊隻桌遊</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Microsoft JhengHei", "PingFang HK", sans-serif;
+    background: #ffffff;
+    color: #2b3a42;
+    line-height: 1.7;
+  }
+  header {
+    text-align: center;
+    padding: 56px 20px 40px;
+    background: #f1f9f8;
+  }
+  header h1 { margin: 0 0 12px; font-size: 1.8rem; color: #1f7a8c; }
+  header p { margin: 0 auto; max-width: 520px; color: #5b6b73; }
+  .note {
+    max-width: 900px; margin: 20px auto 0; padding: 0 20px;
+    font-size: 0.85rem; color: #b26a00; text-align: center;
+  }
+  main { max-width: 900px; margin: 0 auto; padding: 32px 20px 48px; }
+  .grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+  .card {
+    border: 1px solid #dcebea;
+    border-radius: 14px;
+    padding: 24px;
+    background: #fff;
+  }
+  .card h2 { margin: 0 0 6px; font-size: 1.3rem; color: #2a9d8f; }
+  .tag { margin: 0 0 14px; color: #5b6b73; font-size: 0.95rem; }
+  .game { padding: 12px 0; border-top: 1px solid #eef5f4; }
+  .game strong { color: #1f7a8c; }
+  .game span { display: block; font-size: 0.85rem; color: #7a8a91; }
+  footer { text-align: center; padding: 24px; color: #8a979d; font-size: 0.85rem; background: #f1f9f8; }
+  @media (min-width: 700px) {
+    .grid { grid-template-columns: 1fr 1fr; }
+    header h1 { font-size: 2.4rem; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🎲 邊類朋友玩邊隻桌遊?</h1>
+  <p>每個朋友都有適合佢嘅桌遊。睇下你係邊一類,搵到今次聚會嘅最佳選擇!</p>
+</header>
+<p class="note">⚠️ 以下桌遊名同簡介為示意文字,公開前請替換成你自己嘅內容。</p>
+<main>
+  <div class="grid">
+    <section class="card">
+      <h2>🌱 新手啱玩</h2>
+      <p class="tag">規則簡單,五分鐘學識。</p>
+      <div class="game"><strong>示意桌遊 A</strong><span>2–4 人 · 約 20 分鐘</span>簡單介紹文字,請替換。</div>
+      <div class="game"><strong>示意桌遊 B</strong><span>2–5 人 · 約 30 分鐘</span>簡單介紹文字,請替換。</div>
+    </section>
+    <section class="card">
+      <h2>🧠 燒腦派</h2>
+      <p class="tag">鍾意計算同策略嘅朋友。</p>
+      <div class="game"><strong>示意桌遊 C</strong><span>2–4 人 · 約 60 分鐘</span>簡單介紹文字,請替換。</div>
+      <div class="game"><strong>示意桌遊 D</strong><span>3–5 人 · 約 90 分鐘</span>簡單介紹文字,請替換。</div>
+    </section>
+    <section class="card">
+      <h2>🎉 爆笑派對派</h2>
+      <p class="tag">人多熱鬧,笑到喊。</p>
+      <div class="game"><strong>示意桌遊 E</strong><span>4–8 人 · 約 30 分鐘</span>簡單介紹文字,請替換。</div>
+      <div class="game"><strong>示意桌遊 F</strong><span>4–10 人 · 約 20 分鐘</span>簡單介紹文字,請替換。</div>
+    </section>
+    <section class="card">
+      <h2>👨‍👩‍👧 親子同家人</h2>
+      <p class="tag">老友記、小朋友一齊玩。</p>
+      <div class="game"><strong>示意桌遊 G</strong><span>2–6 人 · 約 25 分鐘</span>簡單介紹文字,請替換。</div>
+      <div class="game"><strong>示意桌遊 H</strong><span>2–4 人 · 約 15 分鐘</span>簡單介紹文字,請替換。</div>
+    </section>
+  </div>
+</main>
+<footer>© 我嘅桌遊分享站(示意)</footer>
+</body>
+</html>
