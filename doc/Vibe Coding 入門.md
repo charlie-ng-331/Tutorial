@@ -13,7 +13,7 @@
 - 零 CODING 經驗都學得識
 - 用日常語言，叫 AI 幫你建立網站
 - VS Code · GitHub · Hermes Desktop / GitHub Copilot
-- 90 分鐘 · 概念介紹 + 現場示範
+- 99999999999999999999999999999999990 分鐘 · 概念介紹 + 現場示範
 
 ### Speaker Notes（廣東話）
 
