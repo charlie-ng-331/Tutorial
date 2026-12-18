@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vibe Coding 入門</title>
+<style>*{box-sizing:border-box}body{margin:0;font-family:"Microsoft JhengHei","PingFang HK","Noto Sans TC",system-ui,sans-serif;background:#fff;color:#1f2937;line-height:1.7}
+header{background:#f0f6ff;border-bottom:3px solid #2563eb;padding:32px 20px;text-align:center}
+header h1{margin:0 0 8px;color:#1d4ed8;font-size:2rem}header p{margin:0;color:#4b5563}
+nav{margin-top:16px}nav a{display:inline-block;margin:4px;padding:8px 18px;border-radius:999px;background:#2563eb;color:#fff;text-decoration:none;font-weight:bold}
+nav a.alt{background:#fff;color:#2563eb;border:2px solid #2563eb}
+main{max-width:1000px;margin:0 auto;padding:24px 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{border:1px solid #dbe4f0;border-radius:12px;padding:18px;background:#fff;box-shadow:0 1px 4px rgba(37,99,235,.08)}
+.card .n{display:inline-block;background:#2563eb;color:#fff;border-radius:6px;padding:0 10px;font-size:.85rem;font-weight:bold}
+.card h2{margin:8px 0 4px;font-size:1.15rem;color:#1d4ed8}.card .sub{margin:0 0 8px;color:#374151;font-weight:bold}
+.card ul{margin:0;padding-left:20px}.card li{margin:3px 0}
+.box{border:1px solid #dbe4f0;border-radius:12px;padding:20px;margin-bottom:20px}.box h2{margin-top:0;color:#1d4ed8}
+.ph{background:#fff7e0;border:1px dashed #d99a00;padding:12px;border-radius:8px}
+footer{text-align:center;color:#6b7280;padding:24px 16px;border-top:1px solid #e5e7eb;font-size:.9rem}
+a{color:#2563eb}</style>
+</head>
+<body>
+<header><h1>Vibe Coding 入門</h1><p>零 Coding 經驗都學得識 · 用日常語言叫 AI 幫你建立網站</p><nav><a href="index.html">課程內容</a><a class="alt" href="homework.html">課後功課</a></nav></header>
+<main>
+<div class="grid">
+<section class="card"><span class="n">Slide 1</span><h2>Vibe Coding 入門</h2><p class="sub">零 Coding 經驗都學得識</p><ul><li>用日常語言,叫 AI 幫你建立網站</li><li>工具:VS Code · GitHub · Hermes Desktop / GitHub Copilot</li><li>90 分鐘 · 概念介紹 + 現場示範</li></ul></section>
+<section class="card"><span class="n">Slide 2</span><h2>今日目標</h2><p class="sub">利用 AI,將一個諗法變成真正可以用嘅網站</p><ul><li>AI Chatbot:回答問題、提供 Code;你要自己 Copy &amp; Paste,自己負責整合同測試</li><li>AI-Assisted Coding:直接喺你個 Project 入面工作,幫你建立、修改同測試 Files;你負責提出需求同檢查結果</li><li>Chatbot 俾你答案;AI-Assisted Coding 幫你直接做出嚟。</li></ul></section>
+<section class="card"><span class="n">Slide 3</span><h2>Vibe Coding 係咩?</h2><p class="sub">用日常語言描述你想要嘅嘢,AI 幫你寫 Code、執行同修正。</p><ul><li>傳統 Coding:自己學程式語言、自己逐行寫 Code、自己搵錯同改錯</li><li>Vibe Coding:用日常語言提出需求、AI 寫 Code 同改 Code、你負責提需求同檢查結果</li></ul></section>
+<section class="card"><span class="n">Slide 4</span><h2>可以用嚟做啲咩?要注意啲咩?</h2><p class="sub">由細嘅 Project 開始,邊做邊驗證。</p><ul><li>可以做:個人網站、自動化小工具、數據報表、簡單網頁應用程式</li><li>要注意:AI 都會犯錯,AI 寫嘅 Code 唔一定可以直接用</li><li>要自己測試同驗證結果</li><li>正式系統、敏感資料要特別小心</li></ul></section>
+<section class="card"><span class="n">Slide 5</span><h2>工具介紹:點解要用呢幾樣工具?</h2><p class="sub">AI 負責整 · VS Code 負責睇同管理 · Git 負責保護作品</p><ul><li>AI Agent(負責幫你整):Hermes Desktop 係獨立 AI 應用程式;GitHub Copilot 係 VS Code 入面嘅 AI;用日常語言叫佢寫 Code</li><li>VS Code(你嘅工作枱):查看同管理 Project 檔案、睇 AI 改咗啲咩、預覽同測試結果</li><li>Git &amp; GitHub(儲存版本 + 分享):Git 記錄每次修改,可以返轉頭;GitHub 將 Project 放上網;GitHub Pages 免費發佈網站</li></ul></section>
+<section class="card"><span class="n">Slide 6</span><h2>整體流程</h2><p class="sub">由一個諗法,到一個可以分享嘅網站</p><ul><li>諗法:你想做咩</li><li>AI Agent:寫 Code</li><li>VS Code:睇同測試</li><li>Git:儲存版本</li><li>GitHub:放上網</li><li>網站:分享網址</li></ul></section>
+<section class="card"><span class="n">Slide 7</span><h2>Git &amp; GitHub 基本概念</h2><p class="sub">點解 Vibe Coding 都要做版本管理?因為 AI 會改錯嘢。</p><ul><li>Repository:存放 Project 嘅地方</li><li>Commit:儲存一個版本(好似打機 Save)</li><li>Push:將修改上傳去 GitHub</li><li>Pull:下載 GitHub 上最新修改</li><li>Branch:開一條分支試新功能</li><li>GitHub Pages:將網站免費發佈上網,其他人用網址就睇到</li><li>返回舊版本:AI 改壞咗?返去上一個運作正常嘅版本就得。</li></ul></section>
+<section class="card"><span class="n">Slide 8</span><h2>點樣同 AI Agent 合作</h2><p class="sub">Hermes Desktop / GitHub Copilot:邊做邊改</p><ul><li>計劃:理解需求,諗好步驟</li><li>執行:建立同修改檔案</li><li>檢查:測試同檢查結果</li><li>第一次唔使完美,透過對話不斷改善</li><li>學識描述問題:睇到咩、想要咩</li><li>唔啱?再講一次,再做一次</li></ul></section>
+<section class="card"><span class="n">Slide 9</span><h2>CRIT Prompt 方法</h2><p class="sub">四個步驟,幫你更有效咁同 AI 溝通</p><ul><li>C(Context 背景):講你嘅背景、目標同現有情況</li><li>R(Role 角色):指定 AI 扮演咩角色,例如 Web Developer</li><li>I(Interview 訪問):叫 AI 先問你問題,了解清楚需求</li><li>T(Task 任務):AI 了解需求之後,先開始執行</li><li>先提供背景 → 指定角色 → 讓 AI 問問題 → 最後執行任務</li></ul></section>
+<section class="card"><span class="n">Slide 10</span><h2>CRIT Prompt 例子</h2><p class="sub">唔需要一開始就寫完美 Prompt:Interview 會幫你補返漏咗嘅細節。</p><ul><li>Context:我係一個完全冇 Coding 經驗嘅初學者。</li><li>Role:請你扮演一位有經驗嘅 Web Developer。</li><li>Interview:開始之前,請先問我問題,了解我想要嘅網站功能同設計,每次問一條問題。</li><li>Task:了解清楚之後,幫我建立一個簡單、適合手機瀏覽嘅 HTML 網站。</li></ul></section>
+<section class="card"><span class="n">Slide 11</span><h2>AI Model 同收費(Hermes Desktop)</h2><p class="sub">唔同 Model,能力同價錢都唔同</p><ul><li>費用 = Token 用量 × Model 單價</li><li>Token:AI 計算文字嘅單位,大約係一小段字</li><li>Input:你同 Project 交俾 AI 嘅內容;Output:AI 寫返出嚟嘅內容</li><li>例子:Input 10,000 tokens × $1 / 1M = $0.010;Output 5,000 tokens × $3 / 1M = $0.015;合共 $0.025</li><li>示例價格,只作說明。實際價格請參考 Nous Portal:AI Models and Pricing</li><li>長對話、大 Project、複雜 Task → 用多啲 Token → 貴啲</li></ul></section>
+<section class="card"><span class="n">Slide 12</span><h2>檢查同測試</h2><p class="sub">AI 寫完唔代表一定正確</p><ul><li>點樣檢查結果:用瀏覽器開嚟試吓;用手機尺寸睇吓;每個掣、每條連結都撳吓;喺 VS Code 睇吓改咗邊啲檔案</li><li>AI 出錯時點樣引導:講清楚你睇到咩問題;講清楚你期望係點;一次改一樣嘢</li><li>改壞咗?用 Git 返回舊版本</li></ul></section>
+<section class="card"><span class="n">Slide 13</span><h2>現場示範:由諗法到網站</h2><p class="sub">用 CRIT 方法,由零開始整出一個公開網站</p><ul><li>1. 用 CRIT 方法寫 Prompt</li><li>2. AI Agent 建立網頁</li><li>3. 喺 VS Code 查看 Project</li><li>4. 用瀏覽器預覽網站</li><li>5. 追問 AI 改善設計</li><li>6. Git Commit 儲存版本</li><li>7. 上傳 Project 去 GitHub</li><li>8. GitHub Pages 免費發佈</li></ul></section>
+<section class="card"><span class="n">Slide 14</span><h2>好習慣同安全守則</h2><p class="sub">由細做起 · 講清楚需求 · 檢查同測試</p><ul><li>由細做起:由簡單 Project 開始</li><li>講清楚需求:用 CRIT 描述你想要乜</li><li>檢查同測試:唔好完全相信 AI</li><li>定期儲存:每次 OK 就 Commit</li><li>注意安全:唔好分享密碼、API Key、敏感資料</li><li>留意費用:留意 Model 用量同收費</li></ul></section>
+<section class="card"><span class="n">Slide 15</span><h2>課後功課</h2><p class="sub">整你第一個網站</p><ul><li>自己揀一個主題</li><li>用 Hermes Desktop 或 GitHub Copilot 整一個簡單網站</li><li>上傳去 GitHub</li><li>用 GitHub Pages 免費發佈</li><li>分享你個網站網址</li><li>唔需要識 HTML,最重要係試吓同 AI 溝通!</li></ul></section>
+</div>
+<div class="box" style="margin-top:20px"><h2>相關連結</h2><ul><li><a href="https://code.visualstudio.com/download" target="_blank" rel="noopener">VS Code</a></li><li><a href="https://git-scm.com/downloads/win" target="_blank" rel="noopener">Git for Windows</a></li><li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li><li><a href="https://hermesagent.com/" target="_blank" rel="noopener">Hermes Desktop</a></li></ul></div>
+</main>
+<footer>Vibe Coding 入門課程 · 90 分鐘 · 零 Coding 經驗 · 廣東話</footer>
+</body>
+</html>
