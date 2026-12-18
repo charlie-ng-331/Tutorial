@@ -9,15 +9,16 @@
 
 ## 1. 課前準備（Demo 前一日完成）
 
-- [ ] 喺 Desktop 開一個空 Folder：`vibe-demo`
+- [x] 喺 Desktop 開一個空 Folder：`vibe-demo`（已建好：`C:\Users\Tan\Desktop\vibe-demo`）
 - [ ] VS Code 已經 Sign in GitHub（左下角見到 GitHub 名）
 - [ ] Hermes Desktop 已經 Sign in，揀好 Model，試過一次 Prompt
 - [ ] GitHub Copilot 已經可以用（後備方案）
 - [ ] Browser 已登入 GitHub
 - [ ] 預先開好以下 Tabs：
-  - GitHub 首頁
-  - Nous Portal：AI Models and Pricing
-- [ ] **後備網站：** 預先完成一個同樣嘅網站，Push 去另一個 Repository（例如 `vibe-demo-backup`），並已開好 GitHub Pages
+  - GitHub 首頁：`https://github.com`
+  - Nous Portal：AI Models and Pricing：`https://portal.nousresearch.com/models`
+- [x] **後備網站：** 已建好 Repository `vibe-demo-backup`（公開），GitHub Pages 已開
+  - 後備網址：`https://charlie-ng-331.github.io/vibe-demo-backup/`
 - [ ] 預先試行整個 Demo 一次，計時
 
 **Demo 當日：**
