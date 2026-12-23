@@ -4,112 +4,67 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>桌遊規則簡介</title>
-<style>
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    font-family: "Microsoft JhengHei", "PingFang HK", Arial, sans-serif;
-    background: #ffffff;
-    color: #222;
-    line-height: 1.7;
-  }
-  header { text-align: center; padding: 32px 16px 16px; background: #fff8e6; border-bottom: 2px solid #ffbf00; }
-  header h1 { margin: 0 0 8px; font-size: 1.8rem; color: #b45309; }
-  header p { margin: 0; color: #78602a; }
-  nav { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; padding: 16px; }
-  nav a {
-    padding: 8px 16px; border: 1px solid #ffbf00; border-radius: 20px;
-    color: #92400e; text-decoration: none; font-size: 0.95rem;
-  }
-  nav a:hover { background: #ffecb3; }
-  main { max-width: 720px; margin: 0 auto; padding: 0 16px 32px; }
-  section { border: 1px solid #f5d98a; border-radius: 12px; padding: 20px; margin-bottom: 20px; }
-  section h2 { margin: 0 0 8px; font-size: 1.4rem; color: #b45309; }
-  .info { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 12px; }
-  .info span { background: #fff1c7; border-radius: 8px; padding: 2px 10px; font-size: 0.9rem; color: #7c4a03; }
-  h3 { margin: 16px 0 4px; font-size: 1.05rem; color: #92400e; }
-  ul { margin: 0; padding-left: 22px; }
-  .note { background: #fff8e6; border: 1px solid #ffbf00; border-radius: 8px; padding: 8px 12px; font-size: 0.9rem; margin-top: 12px; }
-  footer { text-align: center; color: #8a6d2f; font-size: 0.85rem; padding: 16px; border-top: 1px solid #f5d98a; background: #fff8e6; }
-</style>
+<style>*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Microsoft JhengHei","PingFang HK","Noto Sans TC",system-ui,sans-serif;background:#fffbeb;color:#451a03;line-height:1.75}
+header{background:linear-gradient(135deg,#fde68a 0%,#fbbf24 55%,#f59e0b 100%);padding:48px 20px 40px;text-align:center;border-bottom:4px solid #b45309}
+header h1{margin:0 0 10px;color:#451a03;font-size:2.4rem;letter-spacing:.04em}
+header p{margin:0;color:#78350f;font-size:1.1rem}
+nav{margin-top:22px}
+nav a{display:inline-block;margin:4px;padding:9px 22px;border-radius:999px;background:#78350f;color:#fff;text-decoration:none;font-weight:bold;border:2px solid #78350f;transition:transform .15s}
+nav a:hover{transform:translateY(-2px)}
+nav a.alt{background:#fff;color:#78350f}
+main{max-width:860px;margin:0 auto;padding:36px 16px 24px}
+.timeline{position:relative;margin:0;padding:0 0 0 64px;list-style:none}
+.timeline::before{content:"";position:absolute;left:23px;top:8px;bottom:8px;width:4px;border-radius:2px;background:linear-gradient(#fbbf24,#b45309)}
+.item{position:relative;margin-bottom:22px;scroll-margin-top:16px}
+.dot{position:absolute;left:-64px;top:6px;width:46px;height:46px;border-radius:50%;background:#b45309;color:#fff;font-weight:bold;font-size:1.05rem;display:flex;align-items:center;justify-content:center;border:4px solid #fffbeb;box-shadow:0 0 0 2px #fbbf24}
+.card{background:#fff;border:1px solid #fde68a;border-left:6px solid #f59e0b;border-radius:14px;padding:18px 22px;box-shadow:0 2px 8px rgba(180,83,9,.10);transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translateX(4px);box-shadow:0 6px 16px rgba(180,83,9,.18)}
+.card h2{margin:0 0 4px;font-size:1.25rem;color:#92400e}
+.card .sub{margin:0 0 10px;color:#78350f;font-weight:bold}
+.card ul{margin:0;padding-left:20px}.card li{margin:4px 0}.card li::marker{color:#d97706}
+.note{margin:12px 0 0;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:8px 12px;font-size:.9rem;color:#78350f}
+footer{text-align:center;color:#78350f;background:#fef3c7;padding:26px 16px;border-top:2px solid #fde68a;font-size:.9rem}
+a{color:#b45309}
+@media(max-width:560px){header h1{font-size:1.7rem}.timeline{padding-left:48px}.timeline::before{left:15px}.dot{left:-48px;width:34px;height:34px;font-size:.85rem;top:10px}.card{padding:14px 16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}</style>
 </head>
 <body>
-
-<header>
-  <h1>🎲 桌遊規則簡介</h1>
-  <p>俾朋友／桌遊群組嘅快速入門</p>
-  <p><a href="../index.html" style="color:#92400e;">← 返回主頁</a></p>
-</header>
-
-<nav>
-  <a href="#recall">Recall</a>
-  <a href="#uno">UNO</a>
-  <a href="#monopoly">大富翁</a>
-  <a href="#root">Root</a>
-</nav>
-
+<header><h1>🎲 桌遊規則簡介</h1><p>俾朋友／桌遊群組嘅快速入門</p><nav><a class="alt" href="../index.html">課程內容</a><a class="alt" href="../homework.html">課後功課</a><a class="alt" href="../download.html">下載</a><a href="index.html">桌遊規則簡介</a></nav></header>
 <main>
+<ol class="timeline">
 
-  <section id="recall">
-    <h2>Recall 追憶尋蹤</h2>
-    <div class="info"><span>1–4 人</span><span>約 90 分鐘</span><span>14 歲以上</span></div>
-    <p>策略桌遊。你帶領一個部落探索土地、建造建築，收集知識同遺物嚟攞分。</p>
-    <h3>玩法重點</h3>
-    <ul>
-      <li>共 13 回合，大家輪流行動。</li>
-      <li>每回合二揀一：<b>用鑰匙卡</b>（觸發卡牌能力同行動格效果），或者 <b>Recall</b>（攞資源，並收返所有用過嘅鑰匙卡）。</li>
-      <li>行動包括：放追隨者、移動、翻開新區域、起工坊／寶庫／紀念碑。</li>
-      <li>遊戲中途會有數次二揀一嘅「路線」選擇。</li>
-      <li>完結時計分，最高分贏。</li>
-    </ul>
-  </section>
+<li class="item" id="recall"><span class="dot">1</span><section class="card"><h2>Recall 追憶尋蹤</h2><p class="sub">1–4 人 · 約 90 分鐘 · 14 歲以上</p><p>策略桌遊。你帶領一個部落探索土地、建造建築,收集知識同遺物嚟攞分。</p><ul>
+<li>共 13 回合,大家輪流行動。</li>
+<li>每回合二揀一:<b>用鑰匙卡</b>(觸發卡牌能力同行動格效果),或者 <b>Recall</b>(攞資源,並收返所有用過嘅鑰匙卡)。</li>
+<li>行動包括:放追隨者、移動、翻開新區域、起工坊／寶庫／紀念碑。</li>
+<li>遊戲中途會有數次二揀一嘅「路線」選擇。</li>
+<li>完結時計分,最高分贏。</li></ul></section></li>
 
-  <section id="uno">
-    <h2>UNO</h2>
-    <div class="info"><span>2–10 人</span><span>約 30 分鐘</span><span>7 歲以上</span></div>
-    <p>經典咭牌遊戲，目標係最快出清手上所有牌。</p>
-    <h3>玩法重點</h3>
-    <ul>
-      <li>每人起手 7 張牌。</li>
-      <li>出牌要同上一張牌<b>顏色</b>或<b>數字／符號</b>相同。</li>
-      <li>冇牌出就要由牌堆抽一張。</li>
-      <li>特殊牌：跳過、反轉、+2、變色、+4。</li>
-      <li>剩最後一張牌時要喊「UNO!」，唔喊會被罰抽牌。</li>
-    </ul>
-  </section>
+<li class="item" id="uno"><span class="dot">2</span><section class="card"><h2>UNO</h2><p class="sub">2–10 人 · 約 30 分鐘 · 7 歲以上</p><p>經典咭牌遊戲,目標係最快出清手上所有牌。</p><ul>
+<li>每人起手 7 張牌。</li>
+<li>出牌要同上一張牌<b>顏色</b>或<b>數字／符號</b>相同。</li>
+<li>冇牌出就要由牌堆抽一張。</li>
+<li>特殊牌:跳過、反轉、+2、變色、+4。</li>
+<li>剩最後一張牌時要喊「UNO!」,唔喊會被罰抽牌。</li></ul></section></li>
 
-  <section id="monopoly">
-    <h2>大富翁</h2>
-    <div class="info"><span>2–6 人</span><span>1–3 小時</span><span>8 歲以上</span></div>
-    <p>買地、收租、令對手破產嘅經典遊戲。</p>
-    <h3>玩法重點</h3>
-    <ul>
-      <li>每人由相同金額開始，擲骰仔前進。</li>
-      <li>行到冇人嘅地可以買；行到別人嘅地要俾租。</li>
-      <li>集齊同色地可以起屋，租金大幅提高。</li>
-      <li>機會、命運咭會帶嚟獎勵或懲罰。</li>
-      <li>最後剩低未破產嘅玩家贏。</li>
-    </ul>
-    <p class="note">不同版本嘅金額同細節可能有少少分別，開始前請睇清楚你手上嗰盒嘅說明書。</p>
-  </section>
+<li class="item" id="monopoly"><span class="dot">3</span><section class="card"><h2>大富翁</h2><p class="sub">2–6 人 · 1–3 小時 · 8 歲以上</p><p>買地、收租、令對手破產嘅經典遊戲。</p><ul>
+<li>每人由相同金額開始,擲骰仔前進。</li>
+<li>行到冇人嘅地可以買;行到別人嘅地要俾租。</li>
+<li>集齊同色地可以起屋,租金大幅提高。</li>
+<li>機會、命運咭會帶嚟獎勵或懲罰。</li>
+<li>最後剩低未破產嘅玩家贏。</li></ul>
+<p class="note">不同版本嘅金額同細節可能有少少分別,開始前請睇清楚你手上嗰盒嘅說明書。</p></section></li>
 
-  <section id="root">
-    <h2>Root</h2>
-    <div class="info"><span>2–4 人</span><span>60–90 分鐘</span><span>10 歲以上</span></div>
-    <p>森林動物爭地盤嘅策略遊戲，每個陣營玩法完全唔同。</p>
-    <h3>玩法重點</h3>
-    <ul>
-      <li>每人揀一個陣營（例如貓侯國、鷹巢王朝、林地聯盟），各有獨特規則。</li>
-      <li>每回合分三個階段：<b>日出、日間、日落</b>。</li>
-      <li>透過出牌、移動、戰鬥、建造嚟攞勝利分。</li>
-      <li>最先到達 30 分嘅玩家贏。</li>
-    </ul>
-    <p class="note">Root 規則比較複雜，建議第一次玩時由熟手帶領。</p>
-  </section>
+<li class="item" id="root"><span class="dot">4</span><section class="card"><h2>Root</h2><p class="sub">2–4 人 · 60–90 分鐘 · 10 歲以上</p><p>森林動物爭地盤嘅策略遊戲,每個陣營玩法完全唔同。</p><ul>
+<li>每人揀一個陣營(例如貓侯國、鷹巢王朝、林地聯盟),各有獨特規則。</li>
+<li>每回合分三個階段:<b>日出、日間、日落</b>。</li>
+<li>透過出牌、移動、戰鬥、建造嚟攞勝利分。</li>
+<li>最先到達 30 分嘅玩家贏。</li></ul>
+<p class="note">Root 規則比較複雜,建議第一次玩時由熟手帶領。</p></section></li>
 
+</ol>
 </main>
-
-<footer>簡單規則摘要，只供參考，詳細請以官方說明書為準。</footer>
-
+<footer>簡單規則摘要,只供參考,詳細請以官方說明書為準。</footer>
 </body>
 </html>
